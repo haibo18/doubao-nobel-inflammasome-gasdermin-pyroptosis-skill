@@ -1,0 +1,5 @@
+name = "doubao-nobel-inflammasome-gasdermin-pyroptosis-skill"
+defaultTargets = ["NobelDaily"]
+
+[[lean_lib]]
+name = "NobelDaily"
